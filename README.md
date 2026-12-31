@@ -1,14 +1,10 @@
-<p align="center">
-  <a href="https://arcfog.com/"><img src="https://arcfog.com/home/ArcFog-Horizontal-Color.svg" width="230" alt="ArcFog"></a>
-</p>
+[![ArcFog over the Singapore skyline](home/ArcFog-Header-Wordmark.jpg)](https://arcfog.com/)
 
 <h1 align="center">Driven by curiosity. Built with purpose.</h1>
 
 <p align="center">
   We explore how the world works and build small tools for everyday life in Singapore.
 </p>
-
-[![Singapore’s waterfront](https://arcfog.com/home/bay.webp)](https://arcfog.com/)
 
 ## Things we build
 
