@@ -29,10 +29,3 @@ How often does the same return machine report being full? We studied repeated re
 An arc has a precise shape. In fog, you may see only a little of it. We love the tension between the elegance of a model and the surprises of the world it describes.
 
 [Visit ArcFog](https://arcfog.com/)
-
-<details>
-<summary>Build the homepage</summary>
-
-Run `python3 home/build.py` to regenerate `home/index.html` from the English content and template. The `arcfog-home` directory contains the standalone static homepage and site icons.
-
-</details>
