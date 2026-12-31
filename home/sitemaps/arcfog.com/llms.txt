@@ -1,0 +1,11 @@
+# ArcFog
+
+> Independent projects exploring everyday questions through technology and data.
+
+## Projects
+
+- [Rain Meh](https://rain.arcfog.com/): Explore Singapore rainfall in five-minute intervals.
+- [Event@SG](https://eventsg.arcfog.com/): Find local events by venue, date and category.
+- [RVM Tracker](https://rvm.arcfog.com/): Check reported machine status and bin fill levels.
+- [Beyond the green light](https://rvm.arcfog.com/research): A fixed study of machine availability.
+- [About ArcFog](https://arcfog.com/#about): The ideas behind these projects.

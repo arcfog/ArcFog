@@ -1,0 +1,91 @@
+{
+  "meta": {
+    "title": "ArcFog | Driven by curiosity. Built with purpose.",
+    "description": "Explore the ideas behind ArcFog and three small projects about rain, local events and recycling in Singapore."
+  },
+  "nav": [
+    [
+      "Projects",
+      "#projects"
+    ],
+    [
+      "About ArcFog",
+      "#about"
+    ]
+  ],
+  "hero": {
+    "lines": [
+      "Driven by curiosity.",
+      "Built with purpose."
+    ],
+    "body": "We are fascinated by how the world works, how technology can help us understand it, and how small ideas can make everyday life a little better."
+  },
+  "philosophy": {
+    "title": "What we believe",
+    "intro": "At ArcFog, we explore, experiment and build. Sometimes for the challenge, sometimes for the fun of it, and sometimes because something deserves to work better.",
+    "values": [
+      [
+        "Curiosity",
+        "We like questions that stay with us after the walk home. Why did it rain on one side of the street? Does that machine always fill up on Sundays?"
+      ],
+      [
+        "Ingenuity",
+        "We enjoy the work behind a simple interaction. A five-minute step on a map can turn a series of measurements into a story you can follow."
+      ],
+      [
+        "Responsibility",
+        "We think about the person who acts on a reading. If someone is about to carry a bag of bottles across the neighbourhood, they deserve to know how much that reading can tell them."
+      ]
+    ]
+  },
+  "projects": {
+    "title": "Things we build",
+    "intro": "Three side projects from everyday life in Singapore. We made them for the pleasure of figuring things out, and we share them in case they make someone else’s day a little easier.",
+    "items": [
+      {
+        "title": "Rain Meh",
+        "body": "Step through Singapore’s rainfall map in five-minute intervals.",
+        "url": "https://rain.arcfog.com/",
+        "question": "Did the rain reach your street?",
+        "behind": "A single map shows where rain fell. Moving through the same view in time lets you follow a shower from one neighbourhood to the next. You can see how different the journey home might have been ten minutes earlier."
+      },
+      {
+        "title": "Event@SG",
+        "body": "Look up a venue or browse Singapore events by category.",
+        "url": "https://eventsg.arcfog.com/",
+        "question": "What could we try this weekend?",
+        "behind": "A search box helps when you know what you want. Browsing by category gives you a way in when you don’t. Putting both on the same page leaves room for a workshop or performance you would never have thought to search for."
+      },
+      {
+        "title": "RVM Tracker",
+        "body": "Find a return machine and check its reported status and fill level.",
+        "url": "https://rvm.arcfog.com/",
+        "question": "Is it worth carrying those bottles over?",
+        "behind": "A dot on a map tells you where a machine is. A fill reading tells you something about the trip ahead. Keeping a history lets us ask a wider question. How often does the same machine report being full?"
+      }
+    ],
+    "behindTitle": "Behind the projects"
+  },
+  "story": {
+    "label": "A closer look · RVM Tracker",
+    "title": "Beyond the green light",
+    "body": "What starts as a way to save one trip can help us ask how well a public service works. We looked at repeated readings from return machines across Singapore. A machine that often reports being full deserves a closer look. Its status alone cannot tell us how many people went home with their bottles.",
+    "links": [
+      [
+        "Read the study",
+        "https://rvm.arcfog.com/research"
+      ],
+      [
+        "Explore the data",
+        "https://rvm.arcfog.com/analytics"
+      ]
+    ]
+  },
+  "about": {
+    "title": "About ArcFog",
+    "body": "An arc has a precise shape. In fog, you may see only a little of it. We love the tension between the two, between the elegance of a model and the surprises of the world it describes.",
+    "mark": "The three curves in our mark echo air flowing over a ridge and the contours of the land beneath it.",
+    "vision": "We hope to give more people the freedom to follow their own questions, look at the evidence and find something we missed."
+  },
+  "footer": "Back to top ↑"
+}

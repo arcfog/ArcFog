@@ -1,0 +1,6 @@
+.DS_Store
+.cloudflare/
+__pycache__/
+.env*
+*.key
+*.pem

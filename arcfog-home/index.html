@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en-SG">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ArcFog | Driven by curiosity. Built with purpose.</title>
+  <meta name="description" content="Explore the ideas behind ArcFog and three small projects about rain, local events and recycling in Singapore.">
+  <meta property="og:title" content="ArcFog | Driven by curiosity. Built with purpose.">
+  <meta property="og:description" content="Explore the ideas behind ArcFog and three small projects about rain, local events and recycling in Singapore.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://arcfog.com/">
+  <meta property="og:image" content="https://arcfog.com/home/bay.webp">
+  <meta property="og:image:alt" content="Singapore’s Marina Bay skyline at sunset">
+  <meta property="og:site_name" content="ArcFog">
+  <meta property="og:locale" content="en_SG">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "ArcFog",
+    "url": "https://arcfog.com/",
+    "inLanguage": "en-SG",
+    "publisher": {"@type": "Organization", "name": "ArcFog", "url": "https://arcfog.com/"}
+  }
+  </script>
+  <link rel="canonical" href="https://arcfog.com/">
+  <link rel="icon" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <style>
+    * { box-sizing: border-box }
+    body {
+      margin: 0;
+      background: #092438;
+      color: #e1eff1;
+      font: 17px/1.6 system-ui, sans-serif;
+    }
+    a { color: inherit; text-decoration: none }
+    a:focus-visible { outline: 3px solid #72e3cb; outline-offset: 5px }
+    a:hover, .project:hover strong, .links a, footer a { color: #72e3cb }
+    .wrap { width: min(84%, 1160px); margin: auto }
+    .scene {
+      min-height: 92svh;
+      display: flex;
+      flex-direction: column;
+      background: linear-gradient(0deg, #092438, transparent 32%),
+                  linear-gradient(90deg, #092438 0%, #092438e8 44%, transparent 72%),
+                  url('/home/bay.webp') 60% center / cover no-repeat;
+    }
+    header, footer, nav, .links {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px 28px;
+      font-size: 15px;
+      font-weight: 600;
+    }
+    header, footer { justify-content: space-between; padding: 36px 0 }
+    header img { width: clamp(140px, 14vw, 200px); filter: brightness(0) invert(1) }
+    .intro { padding: 9vh 0 14vh }
+    h1, h2, h3, p { margin: 0 }
+    h1, h2 {
+      color: white;
+      font: 500 clamp(44px, 5.6vw, 86px)/1.06 Georgia, serif;
+      letter-spacing: -.05em;
+    }
+    h1 span { display: block; color: #72e3cb }
+    .intro p { max-width: 490px; margin-top: 26px; font-size: 19px }
+    section.wrap { padding: 80px 0; border-top: 1px solid #ffffff38 }
+    h2 { font-size: clamp(38px, 4vw, 58px) }
+    .lead { max-width: 720px; margin: 22px 0 42px; font-size: 19px }
+    .columns { display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px }
+    h3 { font-size: 22px; line-height: 1.3; color: white; margin-bottom: 14px }
+    .values > div { border-top: 1px solid #ffffff38; padding-top: 24px }
+    .label { font-size: 16px; color: #72e3cb; font-weight: 600; margin-bottom: 20px }
+    .project {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      min-height: 130px;
+      margin-bottom: 28px;
+    }
+    .project img { flex-shrink: 0; border-radius: 50%; width: 30%; height: auto; aspect-ratio: 1 }
+    .project strong { color: white; font-size: 22px; letter-spacing: -.03em }
+    .project p { font-size: 16px; line-height: 1.45 }
+    article > p, .values p { color: #c5d9de }
+    .split { display: grid; grid-template-columns: 2fr 3fr; gap: 7% }
+    .links { margin-top: 24px }
+    .links a, footer a { text-decoration: underline; text-underline-offset: 5px }
+    #about p + p { margin-top: 18px }
+    .mark { width: 135px; margin-top: 26px }
+    .vision { color: #72e3cb; font: 26px/1.4 Georgia, serif }
+    footer { border-top: 1px solid #ffffff38 }
+    @media (max-width: 1000px) {
+      .columns, .split { grid-template-columns: 1fr; gap: 32px }
+      .project img { width: 96px }
+      .project { min-height: 0; margin-bottom: 20px }
+      .scene {
+        min-height: auto;
+        background: linear-gradient(#092438 48%, transparent 78%, #092438 100%),
+                    url('/home/bay.webp') 70% bottom / auto 55% no-repeat;
+      }
+      .intro { padding: 64px 0 clamp(230px, 48vw, 400px) }
+      h1 { font-size: clamp(40px, 7vw, 68px) }
+      section.wrap { padding: 54px 0 }
+      article + article { border-top: 1px solid #ffffff38; padding-top: 32px }
+    }
+    @media (max-width: 520px) {
+      .wrap { width: 88% }
+      header { padding: 24px 0; gap: 16px }
+      header img { width: 112px }
+      nav { gap: 14px; font-size: 14px }
+      .intro p, .lead { font-size: 17px }
+      .project img { width: 78px }
+      .project { gap: 16px }
+    }
+  </style>
+</head>
+<body id="top">
+  <div class="scene">
+    <header class="wrap">
+      <img src="/home/ArcFog-Horizontal-Color.svg" alt="ArcFog">
+      <nav aria-label="Main"><a href="#projects">Projects</a> <a href="#about">About ArcFog</a></nav>
+    </header>
+    <div class="wrap intro">
+      <h1>Driven by curiosity. <span>Built with purpose.</span></h1>
+      <p>We are fascinated by how the world works, how technology can help us understand it, and how small ideas can make everyday life a little better.</p>
+    </div>
+  </div>
+  <main>
+    <section id="philosophy" class="wrap">
+      <h2>What we believe</h2>
+      <p class="lead">At ArcFog, we explore, experiment and build. Sometimes for the challenge, sometimes for the fun of it, and sometimes because something deserves to work better.</p>
+      <div class="columns values">
+        <div><h3>Curiosity</h3><p>We like questions that stay with us after the walk home. Why did it rain on one side of the street? Does that machine always fill up on Sundays?</p></div>
+<div><h3>Ingenuity</h3><p>We enjoy the work behind a simple interaction. A five-minute step on a map can turn a series of measurements into a story you can follow.</p></div>
+<div><h3>Responsibility</h3><p>We think about the person who acts on a reading. If someone is about to carry a bag of bottles across the neighbourhood, they deserve to know how much that reading can tell them.</p></div>
+      </div>
+    </section>
+    <section id="projects" class="wrap">
+      <h2>Things we build</h2>
+      <p class="lead">Three side projects from everyday life in Singapore. We made them for the pleasure of figuring things out, and we share them in case they make someone else’s day a little easier.</p>
+      <h3 class="label">Behind the projects</h3>
+      <div class="columns" role="group" aria-label="Side projects">
+        <article>
+          <a class="project" href="https://rain.arcfog.com/">
+            <img src="/home/rain.webp" alt="" width="109" height="109">
+            <div><strong>Rain Meh</strong><p>Step through Singapore’s rainfall map in five-minute intervals.</p></div>
+          </a>
+          <h3>Did the rain reach your street?</h3>
+          <p>A single map shows where rain fell. Moving through the same view in time lets you follow a shower from one neighbourhood to the next. You can see how different the journey home might have been ten minutes earlier.</p>
+        </article>
+<article>
+          <a class="project" href="https://eventsg.arcfog.com/">
+            <img src="/home/events.webp" alt="" width="109" height="109">
+            <div><strong>Event@SG</strong><p>Look up a venue or browse Singapore events by category.</p></div>
+          </a>
+          <h3>What could we try this weekend?</h3>
+          <p>A search box helps when you know what you want. Browsing by category gives you a way in when you don’t. Putting both on the same page leaves room for a workshop or performance you would never have thought to search for.</p>
+        </article>
+<article>
+          <a class="project" href="https://rvm.arcfog.com/">
+            <img src="/home/recycling.webp" alt="" width="109" height="109">
+            <div><strong>RVM Tracker</strong><p>Find a return machine and check its reported status and fill level.</p></div>
+          </a>
+          <h3>Is it worth carrying those bottles over?</h3>
+          <p>A dot on a map tells you where a machine is. A fill reading tells you something about the trip ahead. Keeping a history lets us ask a wider question. How often does the same machine report being full?</p>
+        </article>
+      </div>
+    </section>
+    <section id="story" class="wrap split">
+      <div>
+        <p class="label">A closer look · RVM Tracker</p>
+        <h2>Beyond the green light</h2>
+      </div>
+      <div>
+        <p>What starts as a way to save one trip can help us ask how well a public service works. We looked at repeated readings from return machines across Singapore. A machine that often reports being full deserves a closer look. Its status alone cannot tell us how many people went home with their bottles.</p>
+        <div class="links"><a href="https://rvm.arcfog.com/research">Read the study</a> <a href="https://rvm.arcfog.com/analytics">Explore the data</a></div>
+      </div>
+    </section>
+    <section id="about" class="wrap split">
+      <div>
+        <h2>About ArcFog</h2>
+        <svg class="mark" viewBox="0 0 951 426" aria-hidden="true"><g fill="#48D9C4" transform="translate(-150 -280) scale(1)"><path d="M234 566 C419 569 540 310 737 310 C838 310 926 372 983 464 C913 396 837 369 756 369 C572 369 431 600 234 566 Z"/><path d="M180 625 L197 604 C428 619 573 405 783 405 C878 405 966 452 1027 530 C954 479 890 454 815 454 C601 454 448 675 180 625 Z"/><path d="M297 665 C487 660 685 488 858 488 C955 488 1025 536 1071 599 C996 554 935 537 891 537 C683 537 489 720 297 665 Z"/></g></svg>
+      </div>
+      <div>
+        <p>An arc has a precise shape. In fog, you may see only a little of it. We love the tension between the two, between the elegance of a model and the surprises of the world it describes.</p>
+        <p>The three curves in our mark echo air flowing over a ridge and the contours of the land beneath it.</p>
+        <p class="vision">We hope to give more people the freedom to follow their own questions, look at the evidence and find something we missed.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <span>© ArcFog</span>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+</body>
+</html>
