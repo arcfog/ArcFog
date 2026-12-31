@@ -2,10 +2,6 @@
 
 <h1 align="center">Driven by curiosity. Built with purpose.</h1>
 
-<p align="center">
-  We explore how the world works and build small tools for everyday life in Singapore.
-</p>
-
 ## Things we build
 
 | | Project | What you can do |
