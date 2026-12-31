@@ -1,5 +1,6 @@
 """Build the static homepage using only the Python standard library."""
 import json
+from shutil import copyfile
 from html import escape
 from pathlib import Path
 from string import Template
@@ -81,4 +82,17 @@ def render(data):
 
 if __name__ == "__main__":
     content = json.loads((HOME / "homepage.en.json").read_text())
-    (HOME / "index.html").write_text(render(content))
+    html = render(content)
+    (HOME / "index.html").write_text(html)
+
+    # GitHub Pages serves project sites below the repository name.
+    docs = HOME.parent / "docs"
+    (docs / "home").mkdir(parents=True, exist_ok=True)
+    pages_html = html.replace('src="/home/', 'src="home/').replace("url('/home/", "url('home/")
+    for icon in ("favicon.svg", "apple-touch-icon.png"):
+        copyfile(HOME.parent / "arcfog-home" / icon, docs / icon)
+        pages_html = pages_html.replace(f'href="/{icon}"', f'href="{icon}"')
+    for asset in ("ArcFog-Horizontal-Color.svg", "bay.webp", "rain.webp", "events.webp", "recycling.webp"):
+        copyfile(HOME / asset, docs / "home" / asset)
+    (docs / "index.html").write_text(pages_html)
+    (docs / ".nojekyll").touch()
