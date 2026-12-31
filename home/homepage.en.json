@@ -68,16 +68,14 @@
         "body": "Explore Chinese lunar dates, solar terms and eclipses.",
         "url": "https://calendar.arcfog.com/",
         "question": "When does a new month begin?",
-        "behind": "The new moon can occur just before midnight or just after. That difference can shift the start of a lunar month by a day. We use the DE441 ephemeris to explore how the motions of the Sun and Moon shape the Chinese calendar.",
-        "symbol": "☾"
+        "behind": "The new moon can occur just before midnight or just after. That difference can shift the start of a lunar month by a day. We use the DE441 ephemeris to explore how the motions of the Sun and Moon shape the Chinese calendar."
       },
       {
         "title": "uniUnit",
         "body": "Convert measurements and explore how units relate.",
         "url": "https://uniunit.arcfog.com/",
         "question": "What makes two units equivalent?",
-        "behind": "A pascal is a newton per square metre. Express it in base units and you can see how mass, length and time combine to describe pressure. uniUnit lets you inspect those relationships and define units of your own.",
-        "symbol": "m/s"
+        "behind": "A pascal is a newton per square metre. Express it in base units and you can see how mass, length and time combine to describe pressure. uniUnit lets you inspect those relationships and define units of your own."
       }
     ],
     "behindTitle": "Behind the projects"

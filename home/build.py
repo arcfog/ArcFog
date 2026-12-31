@@ -10,6 +10,8 @@ IMAGES = {
     "https://rain.arcfog.com/": "rain",
     "https://eventsg.arcfog.com/": "events",
     "https://rvm.arcfog.com/": "recycling",
+    "https://calendar.arcfog.com/": "calendar",
+    "https://uniunit.arcfog.com/": "uniunit",
 }
 
 
@@ -34,14 +36,10 @@ def render(data):
     if items:
         cards = []
         for item in items:
-            if "symbol" in item:
-                artwork = f'<span class="symbol" aria-hidden="true">{escape(item["symbol"])}</span>'
-            else:
-                image = IMAGES[item["url"]]
-                artwork = f'<img src="/home/{image}.webp" alt="" width="109" height="109">'
+            image = IMAGES[item["url"]]
             cards.append(f'''<article>
           <a class="project" href="{escape(item["url"])}">
-            {artwork}
+            <img src="/home/{image}.webp" alt="" width="109" height="109">
             <div><strong>{escape(item["title"])}</strong><p>{escape(item["body"])}</p></div>
           </a>
           <h3>{escape(item["question"])}</h3>
@@ -97,7 +95,7 @@ if __name__ == "__main__":
     for icon in ("favicon.svg", "apple-touch-icon.png"):
         copyfile(HOME.parent / "arcfog-home" / icon, docs / icon)
         pages_html = pages_html.replace(f'href="/{icon}"', f'href="{icon}"')
-    for asset in ("ArcFog-Horizontal-Color.svg", "bay.webp", "rain.webp", "events.webp", "recycling.webp"):
+    for asset in ("ArcFog-Horizontal-Color.svg", "bay.webp", *(name + ".webp" for name in IMAGES.values())):
         copyfile(HOME / asset, docs / "home" / asset)
     (docs / "index.html").write_text(pages_html)
     (docs / ".nojekyll").touch()

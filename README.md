@@ -9,8 +9,8 @@
 | <a href="https://rain.arcfog.com/"><img src="https://arcfog.com/home/rain.webp" width="108" alt="Rain Meh"></a> | [**Rain Meh**](https://rain.arcfog.com/) | Did the rain reach your street? Follow a shower across Singapore on a rainfall map that advances in five-minute steps. |
 | <a href="https://eventsg.arcfog.com/"><img src="https://arcfog.com/home/events.webp" width="108" alt="Event@SG"></a> | [**Event@SG**](https://eventsg.arcfog.com/) | Looking for something to do this weekend? Search by venue or browse events by category. |
 | <a href="https://rvm.arcfog.com/"><img src="https://arcfog.com/home/recycling.webp" width="108" alt="RVM Tracker"></a> | [**RVM Tracker**](https://rvm.arcfog.com/) | Before you carry those bottles across the neighbourhood, find a return machine and check its reported status and fill level. |
-| ☾ | [**Astronomical Calendar**](https://calendar.arcfog.com/) | Explore Chinese lunar dates, solar terms and eclipses using the DE441 ephemeris. |
-| m/s | [**uniUnit**](https://uniunit.arcfog.com/) | Convert measurements, inspect dimensions and define your own units. |
+| <a href="https://calendar.arcfog.com/"><img src="home/calendar.webp" width="108" alt="calendar"></a> | [**Astronomical Calendar**](https://calendar.arcfog.com/) | Explore Chinese lunar dates, solar terms and eclipses using the DE441 ephemeris. |
+| <a href="https://uniunit.arcfog.com/"><img src="home/uniunit.webp" width="108" alt="uniunit"></a> | [**uniUnit**](https://uniunit.arcfog.com/) | Convert measurements, inspect dimensions and define your own units. |
 
 ## Beyond the green light
 

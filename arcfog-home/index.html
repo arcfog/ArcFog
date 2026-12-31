@@ -80,14 +80,7 @@
       min-height: 130px;
       margin-bottom: 28px;
     }
-    .project img, .symbol { flex-shrink: 0; border-radius: 50%; width: 30%; height: auto; aspect-ratio: 1 }
-    .symbol {
-      display: grid;
-      place-items: center;
-      background: #103249;
-      color: #72e3cb;
-      font: 34px Georgia, serif;
-    }
+    .project img { flex-shrink: 0; border-radius: 50%; width: 30%; height: auto; aspect-ratio: 1 }
     @media (min-width: 1001px) {
       .projects { grid-template-columns: repeat(6, 1fr) }
       .projects article { grid-column: span 2 }
@@ -105,7 +98,7 @@
     footer { border-top: 1px solid #ffffff38 }
     @media (max-width: 1000px) {
       .columns, .split { grid-template-columns: 1fr; gap: 32px }
-      .project img, .symbol { width: 96px }
+      .project img { width: 96px }
       .project { min-height: 0; margin-bottom: 20px }
       .scene {
         min-height: auto;
@@ -123,7 +116,7 @@
       header img { width: 112px }
       nav { gap: 14px; font-size: 14px }
       .intro p, .lead { font-size: 17px }
-      .project img, .symbol { width: 78px }
+      .project img { width: 78px }
       .project { gap: 16px }
     }
   </style>
@@ -180,7 +173,7 @@
         </article>
 <article>
           <a class="project" href="https://calendar.arcfog.com/">
-            <span class="symbol" aria-hidden="true">☾</span>
+            <img src="/home/calendar.webp" alt="" width="109" height="109">
             <div><strong>Astronomical Calendar</strong><p>Explore Chinese lunar dates, solar terms and eclipses.</p></div>
           </a>
           <h3>When does a new month begin?</h3>
@@ -188,7 +181,7 @@
         </article>
 <article>
           <a class="project" href="https://uniunit.arcfog.com/">
-            <span class="symbol" aria-hidden="true">m/s</span>
+            <img src="/home/uniunit.webp" alt="" width="109" height="109">
             <div><strong>uniUnit</strong><p>Convert measurements and explore how units relate.</p></div>
           </a>
           <h3>What makes two units equivalent?</h3>
