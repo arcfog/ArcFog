@@ -34,10 +34,14 @@ def render(data):
     if items:
         cards = []
         for item in items:
-            image = IMAGES[item["url"]]
+            if "symbol" in item:
+                artwork = f'<span class="symbol" aria-hidden="true">{escape(item["symbol"])}</span>'
+            else:
+                image = IMAGES[item["url"]]
+                artwork = f'<img src="/home/{image}.webp" alt="" width="109" height="109">'
             cards.append(f'''<article>
           <a class="project" href="{escape(item["url"])}">
-            <img src="/home/{image}.webp" alt="" width="109" height="109">
+            {artwork}
             <div><strong>{escape(item["title"])}</strong><p>{escape(item["body"])}</p></div>
           </a>
           <h3>{escape(item["question"])}</h3>
@@ -48,7 +52,7 @@ def render(data):
       <h2>{escape(projects["title"])}</h2>
       <p class="lead">{escape(projects["intro"])}</p>
       <h3 class="label">{escape(projects["behindTitle"])}</h3>
-      <div class="columns" role="group" aria-label="Side projects">
+      <div class="columns projects" role="group" aria-label="Side projects">
         {chr(10).join(cards)}
       </div>
     </section>
@@ -84,6 +88,7 @@ if __name__ == "__main__":
     content = json.loads((HOME / "homepage.en.json").read_text())
     html = render(content)
     (HOME / "index.html").write_text(html)
+    (HOME.parent / "arcfog-home" / "index.html").write_text(html)
 
     # GitHub Pages serves project sites below the repository name.
     docs = HOME.parent / "docs"

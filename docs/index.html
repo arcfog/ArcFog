@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ArcFog | Driven by curiosity. Built with purpose.</title>
-  <meta name="description" content="Explore the ideas behind ArcFog and three small projects about rain, local events and recycling in Singapore.">
+  <meta name="description" content="ArcFog follows questions about how the world works, finds joy in building technology and considers the people who use it.">
   <meta property="og:title" content="ArcFog | Driven by curiosity. Built with purpose.">
-  <meta property="og:description" content="Explore the ideas behind ArcFog and three small projects about rain, local events and recycling in Singapore.">
+  <meta property="og:description" content="ArcFog follows questions about how the world works, finds joy in building technology and considers the people who use it.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://arcfog.com/">
   <meta property="og:image" content="https://arcfog.com/home/bay.webp">
@@ -80,7 +80,19 @@
       min-height: 130px;
       margin-bottom: 28px;
     }
-    .project img { flex-shrink: 0; border-radius: 50%; width: 30%; height: auto; aspect-ratio: 1 }
+    .project img, .symbol { flex-shrink: 0; border-radius: 50%; width: 30%; height: auto; aspect-ratio: 1 }
+    .symbol {
+      display: grid;
+      place-items: center;
+      background: #103249;
+      color: #72e3cb;
+      font: 34px Georgia, serif;
+    }
+    @media (min-width: 1001px) {
+      .projects { grid-template-columns: repeat(6, 1fr) }
+      .projects article { grid-column: span 2 }
+      .projects article:nth-child(4) { grid-column: 2 / span 2 }
+    }
     .project strong { color: white; font-size: 22px; letter-spacing: -.03em }
     .project p { font-size: 16px; line-height: 1.45 }
     article > p, .values p { color: #c5d9de }
@@ -93,7 +105,7 @@
     footer { border-top: 1px solid #ffffff38 }
     @media (max-width: 1000px) {
       .columns, .split { grid-template-columns: 1fr; gap: 32px }
-      .project img { width: 96px }
+      .project img, .symbol { width: 96px }
       .project { min-height: 0; margin-bottom: 20px }
       .scene {
         min-height: auto;
@@ -111,7 +123,7 @@
       header img { width: 112px }
       nav { gap: 14px; font-size: 14px }
       .intro p, .lead { font-size: 17px }
-      .project img { width: 78px }
+      .project img, .symbol { width: 78px }
       .project { gap: 16px }
     }
   </style>
@@ -124,13 +136,13 @@
     </header>
     <div class="wrap intro">
       <h1>Driven by curiosity. <span>Built with purpose.</span></h1>
-      <p>We are fascinated by how the world works, how technology can help us understand it, and how small ideas can make everyday life a little better.</p>
+      <p>We’re curious about how the world works. We love the challenge of turning an idea into something people can try for themselves, and we care about what happens when they do.</p>
     </div>
   </div>
   <main>
     <section id="philosophy" class="wrap">
       <h2>What we believe</h2>
-      <p class="lead">At ArcFog, we explore, experiment and build. Sometimes for the challenge, sometimes for the fun of it, and sometimes because something deserves to work better.</p>
+      <p class="lead">Sometimes we build something for the sheer pleasure of figuring it out. Sometimes a question that begins in curiosity leads us to a problem worth solving together.</p>
       <div class="columns values">
         <div><h3>Curiosity</h3><p>We like questions that stay with us after the walk home. Why did it rain on one side of the street? Does that machine always fill up on Sundays?</p></div>
 <div><h3>Ingenuity</h3><p>We enjoy the work behind a simple interaction. A five-minute step on a map can turn a series of measurements into a story you can follow.</p></div>
@@ -139,9 +151,9 @@
     </section>
     <section id="projects" class="wrap">
       <h2>Things we build</h2>
-      <p class="lead">Three side projects from everyday life in Singapore. We made them for the pleasure of figuring things out, and we share them in case they make someone else’s day a little easier.</p>
+      <p class="lead">A question can start anywhere. Why does the rain stop at the end of the street? How do we know when a lunar month begins? These are some of the things we’ve built while looking for answers.</p>
       <h3 class="label">Behind the projects</h3>
-      <div class="columns" role="group" aria-label="Side projects">
+      <div class="columns projects" role="group" aria-label="Side projects">
         <article>
           <a class="project" href="https://rain.arcfog.com/">
             <img src="home/rain.webp" alt="" width="109" height="109">
@@ -166,6 +178,22 @@
           <h3>Is it worth carrying those bottles over?</h3>
           <p>A dot on a map tells you where a machine is. A fill reading tells you something about the trip ahead. Keeping a history lets us ask a wider question. How often does the same machine report being full?</p>
         </article>
+<article>
+          <a class="project" href="https://calendar.arcfog.com/">
+            <span class="symbol" aria-hidden="true">☾</span>
+            <div><strong>Astronomical Calendar</strong><p>Explore Chinese lunar dates, solar terms and eclipses.</p></div>
+          </a>
+          <h3>When does a new month begin?</h3>
+          <p>The new moon can occur just before midnight or just after. That difference can shift the start of a lunar month by a day. We use the DE441 ephemeris to explore how the motions of the Sun and Moon shape the Chinese calendar.</p>
+        </article>
+<article>
+          <a class="project" href="https://uniunit.arcfog.com/">
+            <span class="symbol" aria-hidden="true">m/s</span>
+            <div><strong>uniUnit</strong><p>Convert measurements and explore how units relate.</p></div>
+          </a>
+          <h3>What makes two units equivalent?</h3>
+          <p>A pascal is a newton per square metre. Express it in base units and you can see how mass, length and time combine to describe pressure. uniUnit lets you inspect those relationships and define units of your own.</p>
+        </article>
       </div>
     </section>
     <section id="story" class="wrap split">
@@ -186,7 +214,7 @@
       <div>
         <p>An arc has a precise shape. In fog, you may see only a little of it. We love the tension between the two, between the elegance of a model and the surprises of the world it describes.</p>
         <p>The three curves in our mark echo air flowing over a ridge and the contours of the land beneath it.</p>
-        <p class="vision">We hope to give more people the freedom to follow their own questions, look at the evidence and find something we missed.</p>
+        <p class="vision">We hope more people can follow their own questions, change an assumption, see what happens and discover something we missed.</p>
       </div>
     </section>
   </main>

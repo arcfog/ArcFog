@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "ArcFog | Driven by curiosity. Built with purpose.",
-    "description": "Explore the ideas behind ArcFog and three small projects about rain, local events and recycling in Singapore."
+    "description": "ArcFog follows questions about how the world works, finds joy in building technology and considers the people who use it."
   },
   "nav": [
     [
@@ -18,11 +18,11 @@
       "Driven by curiosity.",
       "Built with purpose."
     ],
-    "body": "We are fascinated by how the world works, how technology can help us understand it, and how small ideas can make everyday life a little better."
+    "body": "We’re curious about how the world works. We love the challenge of turning an idea into something people can try for themselves, and we care about what happens when they do."
   },
   "philosophy": {
     "title": "What we believe",
-    "intro": "At ArcFog, we explore, experiment and build. Sometimes for the challenge, sometimes for the fun of it, and sometimes because something deserves to work better.",
+    "intro": "Sometimes we build something for the sheer pleasure of figuring it out. Sometimes a question that begins in curiosity leads us to a problem worth solving together.",
     "values": [
       [
         "Curiosity",
@@ -40,7 +40,7 @@
   },
   "projects": {
     "title": "Things we build",
-    "intro": "Three side projects from everyday life in Singapore. We made them for the pleasure of figuring things out, and we share them in case they make someone else’s day a little easier.",
+    "intro": "A question can start anywhere. Why does the rain stop at the end of the street? How do we know when a lunar month begins? These are some of the things we’ve built while looking for answers.",
     "items": [
       {
         "title": "Rain Meh",
@@ -62,6 +62,22 @@
         "url": "https://rvm.arcfog.com/",
         "question": "Is it worth carrying those bottles over?",
         "behind": "A dot on a map tells you where a machine is. A fill reading tells you something about the trip ahead. Keeping a history lets us ask a wider question. How often does the same machine report being full?"
+      },
+      {
+        "title": "Astronomical Calendar",
+        "body": "Explore Chinese lunar dates, solar terms and eclipses.",
+        "url": "https://calendar.arcfog.com/",
+        "question": "When does a new month begin?",
+        "behind": "The new moon can occur just before midnight or just after. That difference can shift the start of a lunar month by a day. We use the DE441 ephemeris to explore how the motions of the Sun and Moon shape the Chinese calendar.",
+        "symbol": "☾"
+      },
+      {
+        "title": "uniUnit",
+        "body": "Convert measurements and explore how units relate.",
+        "url": "https://uniunit.arcfog.com/",
+        "question": "What makes two units equivalent?",
+        "behind": "A pascal is a newton per square metre. Express it in base units and you can see how mass, length and time combine to describe pressure. uniUnit lets you inspect those relationships and define units of your own.",
+        "symbol": "m/s"
       }
     ],
     "behindTitle": "Behind the projects"
@@ -85,7 +101,7 @@
     "title": "About ArcFog",
     "body": "An arc has a precise shape. In fog, you may see only a little of it. We love the tension between the two, between the elegance of a model and the surprises of the world it describes.",
     "mark": "The three curves in our mark echo air flowing over a ridge and the contours of the land beneath it.",
-    "vision": "We hope to give more people the freedom to follow their own questions, look at the evidence and find something we missed."
+    "vision": "We hope more people can follow their own questions, change an assumption, see what happens and discover something we missed."
   },
   "footer": "Back to top ↑"
 }

@@ -1,11 +1,13 @@
 # ArcFog
 
-> Independent projects exploring everyday questions through technology and data.
+> ArcFog follows questions about how the world works, finds joy in building technology and considers the people who use it.
 
 ## Projects
 
 - [Rain Meh](https://rain.arcfog.com/): Explore Singapore rainfall in five-minute intervals.
 - [Event@SG](https://eventsg.arcfog.com/): Find local events by venue, date and category.
 - [RVM Tracker](https://rvm.arcfog.com/): Check reported machine status and bin fill levels.
+- [Astronomical Calendar](https://calendar.arcfog.com/): Explore Chinese lunar dates, solar terms and eclipses.
+- [uniUnit](https://uniunit.arcfog.com/): Convert measurements and inspect unit relationships.
 - [Beyond the green light](https://rvm.arcfog.com/research): A fixed study of machine availability.
 - [About ArcFog](https://arcfog.com/#about): The ideas behind these projects.
